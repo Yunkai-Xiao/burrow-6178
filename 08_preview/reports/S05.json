@@ -1,0 +1,21 @@
+{
+  "file": "S05.mp4",
+  "frames": 72,
+  "fps": 24,
+  "seconds": 3.0,
+  "h264": "yuv420p",
+  "dimensions": [
+    640,
+    360
+  ],
+  "audio_streams": 0,
+  "continuous_pts": true,
+  "bits_per_second": 727328,
+  "first_keyframes": [
+    1,
+    49
+  ],
+  "thumb_mae_avg": 2.24223,
+  "thumb_mae_peak": 2.46704,
+  "thumb_peak_frame": "B_0271"
+}

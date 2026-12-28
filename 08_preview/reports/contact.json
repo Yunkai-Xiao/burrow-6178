@@ -1,0 +1,10 @@
+{
+  "start": 188,
+  "end": 312,
+  "locked_frames": 125,
+  "max_gap_mm": 0.45240347390063107,
+  "max_support_error_beetle_mm": 0.9376072869591023,
+  "max_support_error_mother_mm": 1.4024052491750927,
+  "checked_pairs_per_frame": 221,
+  "intersection_frames": {}
+}
